@@ -1,0 +1,55 @@
+<html>
+<head>
+<title>Practical-4</title>
+</head>
+<body bgcolor="yellow">
+<h1>Time Table</h1>
+<h2>Netra v. Shirbhate</h2>
+<h3>USN:- CS25032</h3>
+<h4>Section A</h4>
+<table border="3" cellspacing="6" cellpading="3">
+<tr>
+<th>Day/Time</th>
+<th> 7 to 8</th>
+<th> 8 to 9</th>
+<th> 9 to 10</th>
+<th> 10 to 12</th>
+</tr>
+<tr>
+<<th> Monday </th>
+<td rowspan="7" bgcolor="purple"> Dinner </td>
+<td> SMP </td>
+<td> Maths </td>
+<td> CodeTantra </td>
+</tr>
+<tr>
+<th> Tuesday </th>
+<td> SMP </td> 
+<td> Maths </td>
+<td> Codetantra td>
+</tr>
+<tr>
+<th> Wednesday </th>
+<td> Maths </td>
+<td> Maths </td>
+<td> EE </td>
+</tr>
+<tr>
+<th> Thrusday </th>
+<td> EE </td>
+<td> Maths </td>
+<td> Codetantra </td>
+</tr>
+<tr>
+<th> Friday </th>
+<td> English </td>
+<td> Maths </td>
+</tr>
+<tr>
+<th> Saturday </th>
+<td> Chemistry </td>
+<td> EE </td>
+<td> Codetantra </td>
+</tr>
+</body>
+</html>
